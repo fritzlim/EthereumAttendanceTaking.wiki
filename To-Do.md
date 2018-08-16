@@ -1,1 +1,1 @@
-* In App.js, able to read the costInEth values from courses.json and use the values as the value parameter in the Signup() function.
+* In App.js, able to read the costInEth values from courses.json and use the values as the value parameter in the Signup() function. Need to create a global array to hold the values of costInEth. But how to create global variables in App.js?

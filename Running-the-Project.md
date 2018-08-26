@@ -1,0 +1,3 @@
+1. Open 3 terminals. In the first terminal window, navigate into the project folder and run: `truffle compile` `truffle migrate`.
+1. In the second terminal window, run: `ganache-cli`.
+1. In the third terminal window, run: `npm run dev`. A browser window should open up automatically, with the address http://localhost:3000. This shows the dApp. If the browser window doesn't open automatically, launch the browser and navigate to http://localhost:3000.

@@ -1,3 +1,4 @@
 1. Open 3 terminals. In the first terminal window, navigate into the project folder and run: `truffle compile` `truffle migrate`.
 1. In the second terminal window, run: `ganache-cli`.
 1. In the third terminal window, run: `npm run dev`. A browser window should open up automatically, with the address http://localhost:3000. This shows the dApp. If the browser window doesn't open automatically, launch the browser and navigate to http://localhost:3000.
+1. You will also need the MetaMask browser extension installed. If you're using Firefox, see https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/. If you're using Chrome, see https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en.

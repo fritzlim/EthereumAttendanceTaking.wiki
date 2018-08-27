@@ -18,4 +18,5 @@ Once Sublime Text is installed, for Solidity syntax highlighting, we need to add
 2. Select Tools -> Command Palette...
 3. Search for and install "Package Control: Install Package"
 4. Search for and install the "Ethereum" package
-5. Click on the bottom right (the extensions selector) and choose "Solidity". This allows Sublime Text to highlight the Solidity code syntax.
+5. Open a Solidity file
+6. Click on the bottom right (the extensions selector) and choose "Solidity". Sublime Text will highlight the Solidity code.

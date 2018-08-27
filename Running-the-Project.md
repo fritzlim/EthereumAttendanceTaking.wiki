@@ -1,6 +1,6 @@
 1. Open 3 terminals. In the first terminal window, navigate into the project folder and run:
     1. `truffle compile`
-    1. `truffle migrate`.
+    1. `truffle migrate`
 1. In the second terminal window, run `ganache-cli`.
     1. Right-click to copy the account's seed phrase (called the HD Wallet's mnemonic in the ganache-cli output). Note: don't do `ctrl-c` to copy the seed phrase, as this will quit ganache-cli.
 1. In the third terminal window, run `npm run dev`.

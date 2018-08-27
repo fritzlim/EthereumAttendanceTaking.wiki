@@ -4,4 +4,4 @@
 1. You will also need the MetaMask browser extension installed. If you're using Firefox, see https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/. If you're using Chrome, see https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en.
 1. Once the MetaMask browser extension is installed, its icon will be found on the right of the browser address bar. Click on this icon to open MetaMask.
 1. Click on the "Import using account seed phrase" option. Then click inside the Wallet Seed window, and ctrl-v to paste in the seed phrase from ganache-cli.
-1. Enter any password and enter it again.
+1. Enter any password and enter it again. Finally, click the "Restore" button.

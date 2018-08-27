@@ -13,7 +13,7 @@ Taken from https://www.rosehosting.com/blog/install-npm-on-ubuntu-16-04/.
 1. If you're running Lubuntu (i.e. Ubuntu + LXDE GUI), extract the tarball to e.g. your Desktop, and click inside the folder. Double-click the `sublime_text` file to launch Sublime Text.
 1. If you're running Ubuntu Desktop, you'll be prompted to install the tarball after it downloads. Allow the installation, and then click on its icon to launch it.
 
-Need to add the Ethereum package by 
+Once Sublime Text is installed, for Solidity syntax highlighting, we need to add the Ethereum package by doing the following:
 1. Select Tools -> "Install Package Control..."
 2. Select Tools -> Command Palette...
 3. Search for and install "Package Control: Install Package"
